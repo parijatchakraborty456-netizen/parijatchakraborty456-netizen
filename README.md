@@ -1,18 +1,92 @@
-# 💫 About Me:
-Turning raw data into meaningful insights 📊<br><br>Data Science undergraduate exploring the world of analytics, uncovering patterns, and building projects that solve real-world problems.<br><br>From messy datasets to data-driven decisions — documenting my journey, one project at a time.
+<div align="center">
 
+# Hi, I'm Parijat Chakraborty 👋
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashmoreeee_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Parijat Chakraborty) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/parijat chakraborty) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@zuzieeee____) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Parijat Chakraborty) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parijatchakraborty456@gmail.com) 
+### Data Science Student | Aspiring Data Analyst
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=parijatchakraborty456-netizen&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=parijatchakraborty456-netizen&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=parijatchakraborty456-netizen&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Turning raw data into meaningful insights — one dataset, one question, and one project at a time.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/parijatchakraborty456-netizen)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ashmoreeee_)
+[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@zuzieeee____)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parijatchakraborty456@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=parijatchakraborty456-netizen&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+- 🎓 Undergraduate Data Science student
+- 📊 Interested in data analysis, exploratory data analysis, and turning information into clear insights
+- 🧰 Working with Python, SQL, Excel, and data-visualization tools
+- 🌱 Learning by building projects and improving them step by step
+- 🎯 Currently focused on developing practical, portfolio-ready analytics projects
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,r,mysql,git,github" alt="Python, C, C++, R, MySQL, Git and GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint" />
+</p>
+
+## GitHub analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=parijatchakraborty456-netizen&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub profile stats" />
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=parijatchakraborty456-netizen&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parijatchakraborty456-netizen&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" />
+
+</div>
+
+### Contribution activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=parijatchakraborty456-netizen&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
+
+## Featured projects
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explore-All%20Repositories-2ea44f?style=for-the-badge&logo=github)](https://github.com/parijatchakraborty456-netizen?tab=repositories)
+
+</div>
+
+<!--
+When you have selected projects, replace this section with cards like this.
+Use the EXACT repository name in place of REPOSITORY_NAME:
+
+[![Project Card](https://github-readme-stats.vercel.app/api/pin/?username=parijatchakraborty456-netizen&repo=REPOSITORY_NAME&theme=transparent&hide_border=true)](https://github.com/parijatchakraborty456-netizen/REPOSITORY_NAME)
+
+Add 2–4 project cards here. Don't feature unfinished or empty repositories.
+-->
+
+## What I'm working toward
+
+- Building end-to-end data analysis projects
+- Improving SQL and Python problem-solving
+- Practicing data cleaning, visualization, and communicating findings
+- Contributing consistently and learning in public
+
+---
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=parijatchakraborty456-netizen&style=flat-square&color=blueviolet&label=Profile%20views)
+
+*Thanks for stopping by — feel free to explore my repositories!*
+
+</div>
